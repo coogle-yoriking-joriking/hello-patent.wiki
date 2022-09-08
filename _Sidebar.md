@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki">Home</h1>
+<h1><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">Home</h1>
 <h1> 📢 프로젝트 소개 </h1>
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Planning">Planning</a></li>
@@ -11,13 +11,13 @@
 <details>
 <summary> 📑 Meeting Log</summary>
 <ul>
-<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/220904">220905 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">220905 회의록</a></li>
 </ul>
 </details>
 <details>
 <summary>🗨️ Discussion</summary>
 <ul>
-<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki">기획 변경</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">기획 변경</a></li>
 </ul>
 </details>
 <h1> ⚡트러블슈팅 </h1>
