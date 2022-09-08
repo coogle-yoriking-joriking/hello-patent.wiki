@@ -22,6 +22,6 @@
 </details>
 <h1> ⚡트러블슈팅 </h1>
 <h1> 📌그라운드 룰 </h1>
-<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Team-Rule">Team Rule</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Team-Rule">Team Rule</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Github-Rule">Github Rule</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Coding-Convention">Coding Convention</a></li>
