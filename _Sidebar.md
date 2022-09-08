@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">Home</h1>
 <h1> 📢 프로젝트 소개 </h1>
 <ul>
-<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Planning">Planning</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Planning">Planning</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/ERD">ERD</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/API">API</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Wireframe">Wireframe</a></li>
