@@ -1,0 +1,27 @@
+<h1><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki">Home</h1>
+<h1> 📢 프로젝트 소개 </h1>
+<ul>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Planning">Planning</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/ERD">ERD</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/API">API</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Wireframe">Wireframe</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki">Architecture</a></li>
+</ul>
+<h1> 📊 Agile Process </h1>
+<details>
+<summary> 📑 Meeting Log</summary>
+<ul>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/220904">220905 회의록</a></li>
+</ul>
+</details>
+<details>
+<summary>🗨️ Discussion</summary>
+<ul>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki">기획 변경</a></li>
+</ul>
+</details>
+<h1> ⚡트러블슈팅 </h1>
+<h1> 📌그라운드 룰 </h1>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Team-Rule">Team Rule</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Github-Rule">Github Rule</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Coding-Convention">Coding Convention</a></li>
