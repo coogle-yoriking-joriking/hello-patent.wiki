@@ -10,7 +10,6 @@
     - Repository : https://github.com/coogle-yoriking-joriking/hello-patent
 - 기술 스택 : Spring
 
-
 # MVP 시나리오 및 기능 정리
 - 데이터 목표: 1000 개
 - 데이터 종류: 특허 및 실용신안, 해외 특허
