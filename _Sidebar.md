@@ -12,6 +12,7 @@
 <summary> 📑 Meeting Log</summary>
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">220905 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">220905 회의록</a></li>
 </ul>
 </details>
 <details>
