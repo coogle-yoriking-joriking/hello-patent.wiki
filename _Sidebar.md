@@ -24,6 +24,7 @@
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220914">220914 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220915">220915 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220916">220916 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220919">220919 회의록</a></li>
 
 </ul>
 </details>
