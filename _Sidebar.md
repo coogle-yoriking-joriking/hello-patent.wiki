@@ -39,6 +39,9 @@
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">기획 변경</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/8000%EB%A7%8C-%EA%B1%B4%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%88%98%EC%A7%91%ED%95%9C-%EA%B3%BC%EC%A0%95">8000만 건의 특허 데이터를 수집한 과정</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/%5B%EA%B5%AD%EB%82%B4%5D-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EC%84%A4%EC%A0%95%EA%B3%BC-%EB%A7%A4%ED%95%91">[국내] 인덱스 설정과 매핑</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">[해외] 인덱스 설정과 매핑</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">클러스터 설계</a></li>
 </ul>
 </details>
 <h1>⚡트러블슈팅 </h1>
