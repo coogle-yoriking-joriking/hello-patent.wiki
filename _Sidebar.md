@@ -43,6 +43,15 @@
 <h1>⚡트러블슈팅 </h1>
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting-%231">Trouble Shooting #1</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220916">220916 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220919">220919 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220923">220923 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220924">220924 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220926">220926 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220927">220927 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220930">220930 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/221002">221002 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/221004">221004 회의록</a></li>
 </ul>
 <h1> 📌그라운드 룰 </h1>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Team-Rule">Team Rule</a></li>
