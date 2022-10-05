@@ -5,7 +5,7 @@
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/ERD">ERD</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">API</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Wireframe">Wireframe</a></li>
-<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">Architecture</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Architecture">Architecture</a></li>
 </ul>
 <h1> 📊 Agile Process </h1>
 <details>
