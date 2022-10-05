@@ -6,6 +6,7 @@
 - 해결 방안
     - 멀티필드로 애널라이저 분리해서 적용
     - Edge ngram 애널라이저를 -> Ngram 애널라이저
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8ec377e2-7e05-4514-947a-866bb8ea3113/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T131953Z&X-Amz-Expires=86400&X-Amz-Signature=0d8d546a09c54599bff070a59a07a4b845b15901c3fc1c9fa72da3df02e85b55&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
     
     **추가적 해결방안** 
     
