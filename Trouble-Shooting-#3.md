@@ -10,8 +10,7 @@
 
 
     - 인덱스텀과 쿼리텀의 불일치
-    - 
-           
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7249103f-316e-489b-a2e3-353ca0d19bc4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T130751Z&X-Amz-Expires=86400&X-Amz-Signature=dbcb6012d936d34c9717d1c1fceeaefcf96d3999b1928bc31ebddb1c0fc7b000&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
     - 
 
 -  해결과정
