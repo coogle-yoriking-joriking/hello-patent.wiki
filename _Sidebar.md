@@ -41,11 +41,8 @@
 </ul>
 </details>
 <h1>⚡트러블슈팅 </h1>
-<details>
-<summary> 📑 트러블슈팅</summary>
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting-%231">Trouble Shooting #1</a></li>
-</details>
 </ul>
 <h1> 📌그라운드 룰 </h1>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Team-Rule">Team Rule</a></li>
