@@ -1,7 +1,5 @@
 오타 교정기능 + 검색 결과 정확도 개선
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7363e712-bb35-46a4-b5d4-296f5025314a/Untitled.png)
-
 - 문제 상황
     - Nori 애널라이저, Jamo 토큰 필터, edge-ngram 토큰 필터를 적용하여 오타 교정 기능 개발
     - 검색 결과 정확도 문제 발생
