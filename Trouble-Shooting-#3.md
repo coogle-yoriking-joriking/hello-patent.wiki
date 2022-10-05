@@ -15,7 +15,7 @@
 
 -  해결과정
     - 멀티필드 설정 후 애널라이저 분리해서 각 필드별로 적용 
-            사진
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/62108aed-2ac3-41b4-aba5-5d00be13738b/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T130933Z&X-Amz-Expires=86400&X-Amz-Signature=5e4914b2f0d4b1133bcedea2855314d08803cbe70c1fd54ae1efd459fcda55e9&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
     - 두 개의 search_analyzer를 통해 인덱스텀과 쿼리텀이 일치하지 않는 문제 해결
         - jamo_index_analyzer로 만든 인덱스텀
 
