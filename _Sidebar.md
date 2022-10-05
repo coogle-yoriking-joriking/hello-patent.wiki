@@ -38,6 +38,7 @@
 <summary>🗨️ Discussion</summary>
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">기획 변경</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/8000%EB%A7%8C-%EA%B1%B4%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%88%98%EC%A7%91%ED%95%9C-%EA%B3%BC%EC%A0%95">8000만 건의 특허 데이터를 수집한 과정</a></li>
 </ul>
 </details>
 <h1>⚡트러블슈팅 </h1>
