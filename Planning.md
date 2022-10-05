@@ -8,7 +8,7 @@
         - 약 8천만 건의 데이터 조회 목표 1초~3초
 - 프로젝트 깃허브
     - Repository : https://github.com/coogle-yoriking-joriking/hello-patent
-- 기술 스택 : Spring
+- 기술 스택 : Spring, Elasticsearch, Kibana, Logstash
 
 # MVP 시나리오 및 기능 정리
 - 데이터 목표: 1000 개
