@@ -6,7 +6,7 @@
 
 - 문제 원인 분석
     - Nori analyzer + fuzziness 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/773e7b7e-9b80-4fc4-b689-d08ee5e81ca1/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/773e7b7e-9b80-4fc4-b689-d08ee5e81ca1/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T130645Z&X-Amz-Expires=86400&X-Amz-Signature=a3479bbaf740c63c8eb4f207e6af26cbe6c3ac60b90667b77c7f91145fc72641&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 
     - 인덱스텀과 쿼리텀의 불일치
