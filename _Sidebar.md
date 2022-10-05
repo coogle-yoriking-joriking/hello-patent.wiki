@@ -20,7 +20,6 @@
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220909">220909 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220910">220910 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220912">220912 회의록</a></li>
-<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220913">220913 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220914">220914 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220915">220915 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/220916">220916 회의록</a></li>
