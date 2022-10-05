@@ -40,7 +40,7 @@
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">기획 변경</a></li>
 </ul>
 </details>
-<summary>⚡트러블슈팅 </summary>
+<h1>⚡트러블슈팅 </h1>
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting-%231">Trouble Shooting #1</a></li>
 </ul>
