@@ -3,7 +3,7 @@
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Planning">Planning</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/ERD">ERD</a></li>
-<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki">API</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/API-%EC%84%A4%EA%B3%84">API</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Wireframe">Wireframe</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Architecture">Architecture</a></li>
 </ul>
