@@ -42,8 +42,7 @@
 </details>
 <h1>⚡트러블슈팅 </h1>
 <ul>
-<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting---%EC%98%A4%ED%83%80-%EA%B5%90%EC%A0%95-%EA%B8%B0%EB%8A%A5---%EA%B2%80%EC%83%89-%EA%B2%B0%EA%B3%BC-%EC%A0%95%ED%99%95%EB%8F%84-%EA%B0%9C%EC%84%A0-%231">오타 교정 기능 + 검색 결과 정확도 개선 #1</a></li>
-<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting---%EC%98%A4%ED%83%80-%EA%B5%90%EC%A0%95-%EA%B8%B0%EB%8A%A5---%EA%B2%80%EC%83%89-%EA%B2%B0%EA%B3%BC-%EC%A0%95%ED%99%95%EB%8F%84-%EA%B0%9C%EC%84%A0-%232">오타 교정 기능 + 검색 결과 정확도 개선 #2</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting---%EC%98%A4%ED%83%80-%EA%B5%90%EC%A0%95-%EA%B8%B0%EB%8A%A5---%EA%B2%80%EC%83%89-%EA%B2%B0%EA%B3%BC-%EC%A0%95%ED%99%95%EB%8F%84-%EA%B0%9C%EC%84%A0">오타 교정 기능 + 검색 결과 정확도 개선</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting---Elasticsearch-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%84%A4%EC%A0%95">Elasticsearch 메모리 설정</a></li>
 
 </ul>
