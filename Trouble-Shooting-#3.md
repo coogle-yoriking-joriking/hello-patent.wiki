@@ -6,10 +6,10 @@
 
 - 문제 원인 분석
     - Nori analyzer + fuzziness 
-
+ ![](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/773e7b7e-9b80-4fc4-b689-d08ee5e81ca1/Untitled.png)
     - 인덱스텀과 쿼리텀의 불일치
     - 
-           ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/773e7b7e-9b80-4fc4-b689-d08ee5e81ca1/Untitled.png)
+           
     - 
 
 -  해결과정
