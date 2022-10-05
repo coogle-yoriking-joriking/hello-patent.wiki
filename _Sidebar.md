@@ -41,9 +41,9 @@
 </ul>
 </details>
 <h1>⚡트러블슈팅 </h1>
-<ul>
 <details>
 <summary> 📑 트러블슈팅</summary>
+<ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting-%231">Trouble Shooting #1</a></li>
 </details>
 </ul>
