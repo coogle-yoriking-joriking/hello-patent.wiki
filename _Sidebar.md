@@ -42,8 +42,8 @@
 </details>
 <h1>⚡트러블슈팅 </h1>
 <ul>
-<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting-%231">Trouble Shooting - 오타 교정 기능 + 검색 결과 정확도 개선 #1</a></li>
-<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting-%233">Trouble Shooting - 오타 교정 기능 + 검색 결과 정확도 개선 #2</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting-%231">오타 교정 기능 + 검색 결과 정확도 개선 #1</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting-%233">오타 교정 기능 + 검색 결과 정확도 개선 #2</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/hello-patent/wiki/Trouble-Shooting-%232">Trouble Shooting #2</a></li>
 
 </ul>
