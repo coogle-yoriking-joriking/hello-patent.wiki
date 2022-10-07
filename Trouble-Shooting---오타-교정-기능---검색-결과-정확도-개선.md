@@ -51,9 +51,9 @@
 
 ![image](https://user-images.githubusercontent.com/107941880/194084485-d7548b5f-27e1-404c-b639-a57315299aa5.png)
 ### - 레퍼런스 사이트 검색 결과
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b1b94141-665f-4de7-b026-a505bf741624/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T131508Z&X-Amz-Expires=86400&X-Amz-Signature=7d88d2e8729e287f99bd6d4fab7f2280831701276205a6f854eb9c070324e36d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
-
+![image](https://user-images.githubusercontent.com/107941880/194591378-776eac41-3bdb-4e39-9972-1d3415ce9b7b.png)
 ⇒ 사용자가 원하는 결과를 반환하지 않음
+
 
 ### - 안녕, 특허 검색 결과
 ![image](https://user-images.githubusercontent.com/107941880/194085307-632e87e2-0902-4f39-85b0-50987b9373d1.png)
