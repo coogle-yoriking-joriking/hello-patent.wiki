@@ -9,7 +9,9 @@
 
 
 2. 인덱스텀과 쿼리텀의 불일치
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7249103f-316e-489b-a2e3-353ca0d19bc4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T130751Z&X-Amz-Expires=86400&X-Amz-Signature=dbcb6012d936d34c9717d1c1fceeaefcf96d3999b1928bc31ebddb1c0fc7b000&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![인덱스텀과 쿼리텀 불일치](https://user-images.githubusercontent.com/107941880/196490607-0f69f7c9-2c63-44a0-ac74-b7bdac60b6e7.png)
+
+
 
     - 애널라이저와 서치 애널라이저가 유사하지 않아 인덱스텀과 쿼리텀이 일치하지 않았기 때문입니다.
 인덱스텀에서는 다음과 같이 오일저장탱크가 ‘오' ‘일' ‘저' ‘장' 한글자 단위로 자음과 모음이 분리저장됩니다. 하지만 쿼리텀에서는 오일저장탱크 한단어를 자음과 모음을 분리해 하나의 텀으로 저장하였기 때문에 검색 결과가 다르게 나오게 됩니다.
@@ -17,17 +19,17 @@
 
 ##  해결과정 1)
     - 멀티필드 설정 후 애널라이저 분리해서 각 필드별로 적용 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/62108aed-2ac3-41b4-aba5-5d00be13738b/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T130933Z&X-Amz-Expires=86400&X-Amz-Signature=5e4914b2f0d4b1133bcedea2855314d08803cbe70c1fd54ae1efd459fcda55e9&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![멀티필드](https://user-images.githubusercontent.com/107941880/196491082-0b65a6d1-4bfa-4493-9b0b-2eab71be987e.png)
+
 ##  해결과정 2)
     - 두 개의 search_analyzer를 통해 인덱스텀과 쿼리텀이 일치하지 않는 문제 해결
 
 - <p>jamo_index_analyzer로 만든 인덱스텀</p>
- ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/3f08ce0d-8e0c-498e-9b26-c7b4ecdc4fb7/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T131233Z&X-Amz-Expires=86400&X-Amz-Signature=97a83257089709535e15c7c688edad0ffbd7943ecbaa82267c1ae17b6cb51ec6&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+⇒ `ㅇㅗㅇㅣㄹㅈㅓㅈㅏㅇㅌㅐㅇㅋㅡㄹㅡㄹ` ✅
 - <p>jamo_search_analyzer로 만든 쿼리텀 (캐릭터 필터에서 공백제거)</P>
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b856e031-023a-4b06-bc84-caf42f554114/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T131219Z&X-Amz-Expires=86400&X-Amz-Signature=74d14b429dec030b020a46e849b381a55a6e3854d545d6facdc239cc86527089&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+⇒ `ㅇㅗㅇㅣㄹㅈㅓㅈㅏㅇㅌㅐㅇㅋㅡㄹㅡㄹㄱㅏㅈㅊㅜㄴㅊㅏㄹㅑㅇㅇㅛㅇㅂㅡㄹㅔㅇㅣㅋㅡㅇㅡㅣㅁㅏㅅㅡㅌㅓㅅㅣㄹㄹㅣㄴㄷㅓ`
 - <p>jamo_live_blank_search_analyzer로 만든 쿼리텀 (캐릭터 필터에서 공백제거 X)</p> 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/077e6884-ad70-4aee-a595-f7799fe0f4d8/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T131206Z&X-Amz-Expires=86400&X-Amz-Signature=db407c2ce80f02e3cb093e7a4917d45f698d78f9bd6aa869c09eb4c6b5fa297b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
-
+⇒ `ㅇㅗㅇㅣㄹㅈㅓㅈㅏㅇㅌㅐㅇㅋㅡㄹㅡㄹ` ✅
 
 
 ## 해결과정 3)
