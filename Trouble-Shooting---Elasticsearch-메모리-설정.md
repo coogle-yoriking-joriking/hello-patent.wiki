@@ -8,7 +8,8 @@
     - 레플리카 샤드의 수를 0으로 인덱스를 생성한 뒤 인덱스 설정을 1로 변경 프라이머리 샤드의 수를 1개로 줄여서 생성
     - 프라이머리 샤드의 수를 1개로 줄여서 생성
     - EC2 인스턴스의 메모리 용량을 업그레이드 (미실행)
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8ec377e2-7e05-4514-947a-866bb8ea3113/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221005%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221005T131953Z&X-Amz-Expires=86400&X-Amz-Signature=0d8d546a09c54599bff070a59a07a4b845b15901c3fc1c9fa72da3df02e85b55&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+
+![oom](https://user-images.githubusercontent.com/107941880/196493686-db2f06f2-c495-4c3e-a991-f5cef07236d4.png)
 
 ⇒ OOM 발생으로 노드의 이탈과 레플리카 샤드의 배치 실패가 반복됨
 
